@@ -6,7 +6,7 @@ SYK Island and SYK Tools are in English by default; Bahasa Indonesia can be chos
 
 ## Download
 
-**[SYK-OS.apbx (latest)](https://github.com/dansyaku7/sykos/releases/latest/download/SYK-OS.apbx)** · [All releases](https://github.com/dansyaku7/sykos/releases) · [Previous version (1.3.0)](https://github.com/dansyaku7/sykos/releases/download/v1.3.0/SYK-OS.apbx)
+**[SYK-OS.apbx (latest)](https://github.com/dansyaku7/sykos/releases/latest/download/SYK-OS.apbx)** · [All releases](https://github.com/dansyaku7/sykos/releases)
 
 Only want SYK Island (island, dock, Start, SYK Tools) without changing Windows? Download **[SYKIsland.zip](https://github.com/dansyaku7/sykos/releases/latest/download/SYKIsland.zip)**, unzip, and run `SYKIsland.exe`.
 
